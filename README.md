@@ -22,6 +22,11 @@ Additionally, you will need a Wayland compositor that supports the `zwlr-foreign
 ### Arch Linux 
 Glace is present in the AUR under the name `glace-git`.
 
+### Fedora Linux(44 and above)
+```bash
+sudo dnf copr enable amaan/rice
+sudo dnf install glace
+```
 ### Manual Build
 
 To build and install Glace, run the following command after cloning the repository:
